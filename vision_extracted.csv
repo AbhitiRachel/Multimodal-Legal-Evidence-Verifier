@@ -1,0 +1,182 @@
+image_name,object_label,confidence,xmin,ymin,xmax,ymax,source,description,threat_level,scene_summary
+CASE_1.jpg,chair,0.56,124,159,171,221,yolo,,,
+CASE_1.jpg,person,0.54,148,164,285,406,yolo,,,
+CASE_10.jpg,train,0.44,27,135,136,167,yolo,,,
+CASE_11.jpg,truck,0.41,51,23,71,35,yolo,,,
+CASE_11.jpg,clock,0.41,35,115,46,125,yolo,,,
+CASE_12.jpg,no_object_detected,0.0,0,0,0,0,yolo,,,
+CASE_13.jpg,car,0.73,67,106,305,221,yolo,,,
+CASE_13.jpg,person,0.67,293,85,333,209,yolo,,,
+CASE_14.jpg,person,0.91,86,113,167,260,yolo,,,
+CASE_14.jpg,person,0.91,209,309,262,431,yolo,,,
+CASE_14.jpg,person,0.9,60,380,131,541,yolo,,,
+CASE_14.jpg,person,0.89,298,377,380,577,yolo,,,
+CASE_14.jpg,person,0.86,400,24,426,112,yolo,,,
+CASE_14.jpg,person,0.8,114,54,175,160,yolo,,,
+CASE_14.jpg,person,0.77,326,65,370,195,yolo,,,
+CASE_14.jpg,person,0.74,127,9,178,82,yolo,,,
+CASE_14.jpg,person,0.43,268,267,297,367,yolo,,,
+CASE_14.jpg,person,0.4,268,267,294,326,yolo,,,
+CASE_15.jpg,no_object_detected,0.0,0,0,0,0,yolo,,,
+CASE_16.jpg,person,0.55,131,73,160,174,yolo,,,
+CASE_16.jpg,skateboard,0.31,90,151,100,163,yolo,,,
+CASE_17.jpg,no_object_detected,0.0,0,0,0,0,yolo,,,
+CASE_18.jpg,car,0.57,209,0,264,57,yolo,,,
+CASE_18.jpg,person,0.55,303,48,326,104,yolo,,,
+CASE_18.jpg,car,0.31,35,54,122,124,yolo,,,
+CASE_19.jpg,car,0.91,1583,377,1919,810,yolo,,,
+CASE_19.jpg,car,0.89,1456,181,1587,283,yolo,,,
+CASE_19.jpg,car,0.81,1590,221,1746,357,yolo,,,
+CASE_19.jpg,car,0.81,1178,187,1303,309,yolo,,,
+CASE_19.jpg,bus,0.81,642,413,1004,966,yolo,,,
+CASE_19.jpg,car,0.74,1017,175,1145,308,yolo,,,
+CASE_19.jpg,car,0.71,1313,176,1469,291,yolo,,,
+CASE_19.jpg,bus,0.55,1087,391,1429,929,yolo,,,
+CASE_2.jpg,no_object_detected,0.0,0,0,0,0,yolo,,,
+CASE_20.jpg,person,0.78,310,83,334,167,yolo,,,
+CASE_20.jpg,person,0.61,259,144,269,173,yolo,,,
+CASE_20.jpg,truck,0.58,358,257,435,411,yolo,,,
+CASE_20.jpg,person,0.56,260,365,269,398,yolo,,,
+CASE_20.jpg,person,0.55,281,149,291,179,yolo,,,
+CASE_20.jpg,person,0.55,513,150,523,180,yolo,,,
+CASE_20.jpg,truck,0.49,584,234,663,411,yolo,,,
+CASE_20.jpg,person,0.48,337,334,357,394,yolo,,,
+CASE_20.jpg,person,0.46,281,372,291,405,yolo,,,
+CASE_20.jpg,person,0.45,245,142,254,169,yolo,,,
+CASE_20.jpg,person,0.45,494,144,502,172,yolo,,,
+CASE_20.jpg,person,0.44,537,161,547,193,yolo,,,
+CASE_20.jpg,bus,0.44,595,65,671,201,yolo,,,
+CASE_20.jpg,person,0.44,306,162,318,193,yolo,,,
+CASE_20.jpg,person,0.4,307,386,318,420,yolo,,,
+CASE_20.jpg,person,0.4,332,405,345,434,yolo,,,
+CASE_20.jpg,motorcycle,0.37,534,285,546,322,yolo,,,
+CASE_20.jpg,person,0.37,164,182,176,205,yolo,,,
+CASE_20.jpg,person,0.36,332,178,345,206,yolo,,,
+CASE_20.jpg,person,0.35,396,263,423,292,yolo,,,
+CASE_20.jpg,person,0.34,622,263,647,292,yolo,,,
+CASE_20.jpg,person,0.31,562,405,574,435,yolo,,,
+CASE_21.jpg,suitcase,0.49,13,200,119,278,yolo,,,
+CASE_21.jpg,bottle,0.28,63,170,75,198,yolo,,,
+CASE_22.jpg,car,0.31,101,102,132,128,yolo,,,
+CASE_23.jpg,train,0.35,1,33,110,99,yolo,,,
+CASE_24.jpg,clock,0.73,143,64,154,82,yolo,,,
+CASE_25.jpg,person,0.77,91,75,130,187,yolo,,,
+CASE_25.jpg,train,0.4,0,1,124,123,yolo,,,
+CASE_25.jpg,person,0.34,37,34,87,175,yolo,,,
+CASE_26.jpg,truck,0.49,115,68,187,96,yolo,,,
+CASE_26.jpg,car,0.31,116,68,189,96,yolo,,,
+CASE_27.jpg,no_object_detected,0.0,0,0,0,0,yolo,,,
+CASE_28.jpg,person,0.65,75,84,175,380,yolo,,,
+CASE_28.jpg,boat,0.41,324,230,372,250,yolo,,,
+CASE_29.jpg,car,0.91,779,126,985,348,yolo,,,
+CASE_29.jpg,car,0.86,1022,122,1261,299,yolo,,,
+CASE_29.jpg,car,0.81,847,411,1794,996,yolo,,,
+CASE_29.jpg,car,0.75,89,336,598,686,yolo,,,
+CASE_29.jpg,car,0.72,509,186,732,388,yolo,,,
+CASE_29.jpg,bus,0.45,335,413,1630,969,yolo,,,
+CASE_29.jpg,truck,0.42,1662,98,1875,256,yolo,,,
+CASE_29.jpg,car,0.34,427,414,1744,951,yolo,,,
+CASE_3.jpg,truck,0.44,129,10,216,65,yolo,,,
+CASE_30.jpg,person,0.81,276,63,288,96,yolo,,,
+CASE_30.jpg,tv,0.62,121,31,146,52,yolo,,,
+CASE_30.jpg,clock,0.45,199,118,233,154,yolo,,,
+CASE_30.jpg,tv,0.37,58,175,69,186,yolo,,,
+CASE_31.jpg,no_object_detected,0.0,0,0,0,0,yolo,,,
+CASE_32.jpg,no_object_detected,0.0,0,0,0,0,yolo,,,
+CASE_33.jpg,tv,0.54,858,9,1190,384,yolo,,,
+CASE_34.jpg,no_object_detected,0.0,0,0,0,0,yolo,,,
+CASE_35.jpg,tennis racket,0.51,249,109,291,154,yolo,,,
+CASE_35.jpg,dog,0.42,130,75,176,140,yolo,,,
+CASE_35.jpg,train,0.32,123,60,259,165,yolo,,,
+CASE_36.jpg,person,0.48,29,22,64,93,yolo,,,
+CASE_36.jpg,motorcycle,0.34,29,47,65,94,yolo,,,
+CASE_37.jpg,no_object_detected,0.0,0,0,0,0,yolo,,,
+CASE_38.jpg,person,0.9,159,64,222,247,yolo,,,
+CASE_38.jpg,tv,0.76,81,114,132,159,yolo,,,
+CASE_38.jpg,tv,0.74,53,49,76,71,yolo,,,
+CASE_38.jpg,vase,0.58,110,209,194,329,yolo,,,
+CASE_38.jpg,person,0.58,235,74,341,367,yolo,,,
+CASE_38.jpg,person,0.54,125,67,171,209,yolo,,,
+CASE_38.jpg,person,0.52,430,9,534,241,yolo,,,
+CASE_38.jpg,tv,0.52,38,66,109,152,yolo,,,
+CASE_38.jpg,person,0.47,161,44,180,101,yolo,,,
+CASE_39.jpg,person,0.52,101,52,124,134,yolo,,,
+CASE_39.jpg,person,0.38,115,51,142,144,yolo,,,
+CASE_39.jpg,person,0.35,69,47,81,74,yolo,,,
+CASE_39.jpg,person,0.32,102,51,142,143,yolo,,,
+CASE_39.jpg,bench,0.31,0,115,35,154,yolo,,,
+CASE_4.jpg,truck,0.54,132,33,161,51,yolo,,,
+CASE_40.jpg,no_object_detected,0.0,0,0,0,0,yolo,,,
+CASE_41.jpg,no_object_detected,0.0,0,0,0,0,yolo,,,
+CASE_42.jpg,umbrella,0.31,782,195,873,260,yolo,,,
+CASE_43.png,person,0.88,340,17,528,396,yolo,,,
+CASE_44.jpg,person,0.39,109,30,151,109,yolo,,,
+CASE_45.jpg,person,0.74,519,677,842,1262,yolo,,,
+CASE_46.jpg,no_object_detected,0.0,0,0,0,0,yolo,,,
+CASE_47.jpg,cell phone,0.57,513,124,624,198,yolo,,,
+CASE_47.jpg,person,0.51,474,0,805,408,yolo,,,
+CASE_48.jpg,no_object_detected,0.0,0,0,0,0,yolo,,,
+CASE_49.jpg,clock,0.68,33,96,43,107,yolo,,,
+CASE_5.jpg,person,0.84,597,204,689,407,yolo,,,
+CASE_5.jpg,suitcase,0.82,0,359,224,566,yolo,,,
+CASE_5.jpg,suitcase,0.7,683,139,1143,477,yolo,,,
+CASE_5.jpg,person,0.7,350,353,513,570,yolo,,,
+CASE_5.jpg,suitcase,0.6,692,358,918,556,yolo,,,
+CASE_5.jpg,suitcase,0.46,3,14,499,557,yolo,,,
+CASE_50.jpg,tv,0.55,14,46,101,147,yolo,,,
+CASE_6.jpg,no_object_detected,0.0,0,0,0,0,yolo,,,
+CASE_7.jpg,car,0.56,253,62,268,75,yolo,,,
+CASE_7.jpg,car,0.52,267,55,274,66,yolo,,,
+CASE_7.jpg,car,0.44,255,75,273,94,yolo,,,
+CASE_7.jpg,car,0.35,249,60,256,68,yolo,,,
+CASE_7.jpg,car,0.31,262,97,274,123,yolo,,,
+CASE_8.jpg,clock,0.67,292,115,317,139,yolo,,,
+CASE_8.jpg,truck,0.39,162,1,314,109,yolo,,,
+CASE_8.jpg,truck,0.32,11,28,178,114,yolo,,,
+CASE_9.jpg,person,0.43,109,70,153,164,yolo,,,
+CASE_1.jpg,crime_scene_weapon,0.304,0,0,0,0,claude_vision,CLIP detected: a crime scene photo with a weapon,high,Threat level: high
+CASE_11.jpg,crime_scene_weapon,0.435,0,0,0,0,claude_vision,CLIP detected: a crime scene photo with a weapon,high,Threat level: high
+CASE_13.jpg,crime_scene_weapon,0.633,0,0,0,0,claude_vision,CLIP detected: a crime scene photo with a weapon,high,Threat level: high
+CASE_14.jpg,crime_scene_weapon,0.202,0,0,0,0,claude_vision,CLIP detected: a crime scene photo with a weapon,high,Threat level: high
+CASE_15.jpg,crime_scene_weapon,0.614,0,0,0,0,claude_vision,CLIP detected: a crime scene photo with a weapon,high,Threat level: high
+CASE_16.jpg,crime_scene_weapon,0.62,0,0,0,0,claude_vision,CLIP detected: a crime scene photo with a weapon,high,Threat level: high
+CASE_17.jpg,crime_scene_weapon,0.387,0,0,0,0,claude_vision,CLIP detected: a crime scene photo with a weapon,high,Threat level: high
+CASE_2.jpg,crime_scene_weapon,0.469,0,0,0,0,claude_vision,CLIP detected: a crime scene photo with a weapon,high,Threat level: high
+CASE_20.jpg,crime_scene_weapon,0.356,0,0,0,0,claude_vision,CLIP detected: a crime scene photo with a weapon,high,Threat level: high
+CASE_21.jpg,pistol,0.266,0,0,0,0,claude_vision,CLIP detected: a photo of a pistol,high,Threat level: high
+CASE_21.jpg,crime_scene_weapon,0.229,0,0,0,0,claude_vision,CLIP detected: a crime scene photo with a weapon,high,Threat level: high
+CASE_22.jpg,crime_scene_weapon,0.579,0,0,0,0,claude_vision,CLIP detected: a crime scene photo with a weapon,high,Threat level: high
+CASE_23.jpg,crime_scene_weapon,0.205,0,0,0,0,claude_vision,CLIP detected: a crime scene photo with a weapon,high,Threat level: high
+CASE_24.jpg,crime_scene_weapon,0.253,0,0,0,0,claude_vision,CLIP detected: a crime scene photo with a weapon,high,Threat level: high
+CASE_25.jpg,crime_scene_weapon,0.321,0,0,0,0,claude_vision,CLIP detected: a crime scene photo with a weapon,high,Threat level: high
+CASE_26.jpg,crime_scene_weapon,0.405,0,0,0,0,claude_vision,CLIP detected: a crime scene photo with a weapon,high,Threat level: high
+CASE_27.jpg,crime_scene_weapon,0.421,0,0,0,0,claude_vision,CLIP detected: a crime scene photo with a weapon,high,Threat level: high
+CASE_27.jpg,weapon_held,0.329,0,0,0,0,claude_vision,CLIP detected: a photo of a criminal holding a weapon,high,Threat level: high
+CASE_28.jpg,crime_scene_weapon,0.477,0,0,0,0,claude_vision,CLIP detected: a crime scene photo with a weapon,high,Threat level: high
+CASE_29.jpg,crime_scene_weapon,0.782,0,0,0,0,claude_vision,CLIP detected: a crime scene photo with a weapon,high,Threat level: high
+CASE_30.jpg,crime_scene_weapon,0.401,0,0,0,0,claude_vision,CLIP detected: a crime scene photo with a weapon,high,Threat level: critical
+CASE_30.jpg,explosive,0.278,0,0,0,0,claude_vision,CLIP detected: a photo of an explosive device,critical,Threat level: critical
+CASE_31.jpg,crime_scene_weapon,0.687,0,0,0,0,claude_vision,CLIP detected: a crime scene photo with a weapon,high,Threat level: high
+CASE_32.jpg,crime_scene_weapon,0.395,0,0,0,0,claude_vision,CLIP detected: a crime scene photo with a weapon,high,Threat level: high
+CASE_33.jpg,crime_scene_weapon,0.856,0,0,0,0,claude_vision,CLIP detected: a crime scene photo with a weapon,high,Threat level: high
+CASE_35.jpg,crime_scene_weapon,0.467,0,0,0,0,claude_vision,CLIP detected: a crime scene photo with a weapon,high,Threat level: high
+CASE_35.jpg,weapon_held,0.284,0,0,0,0,claude_vision,CLIP detected: a photo of a criminal holding a weapon,high,Threat level: high
+CASE_37.jpg,crime_scene_weapon,0.394,0,0,0,0,claude_vision,CLIP detected: a crime scene photo with a weapon,high,Threat level: high
+CASE_37.jpg,machete,0.287,0,0,0,0,claude_vision,CLIP detected: a photo of a machete,high,Threat level: high
+CASE_38.jpg,crime_scene_weapon,0.673,0,0,0,0,claude_vision,CLIP detected: a crime scene photo with a weapon,high,Threat level: high
+CASE_41.jpg,crime_scene_weapon,0.881,0,0,0,0,claude_vision,CLIP detected: a crime scene photo with a weapon,high,Threat level: high
+CASE_42.jpg,crime_scene_weapon,0.444,0,0,0,0,claude_vision,CLIP detected: a crime scene photo with a weapon,high,Threat level: critical
+CASE_42.jpg,explosive,0.267,0,0,0,0,claude_vision,CLIP detected: a photo of an explosive device,critical,Threat level: critical
+CASE_43.png,crime_scene_weapon,0.809,0,0,0,0,claude_vision,CLIP detected: a crime scene photo with a weapon,high,Threat level: high
+CASE_44.jpg,crime_scene_weapon,0.79,0,0,0,0,claude_vision,CLIP detected: a crime scene photo with a weapon,high,Threat level: high
+CASE_45.jpg,explosive,0.263,0,0,0,0,claude_vision,CLIP detected: a photo of an explosive device,critical,Threat level: critical
+CASE_47.jpg,weapon_held,0.583,0,0,0,0,claude_vision,CLIP detected: a photo of a criminal holding a weapon,high,Threat level: high
+CASE_48.jpg,crime_scene_weapon,0.376,0,0,0,0,claude_vision,CLIP detected: a crime scene photo with a weapon,high,Threat level: high
+CASE_49.jpg,crime_scene_weapon,0.612,0,0,0,0,claude_vision,CLIP detected: a crime scene photo with a weapon,high,Threat level: high
+CASE_5.jpg,explosive,0.319,0,0,0,0,claude_vision,CLIP detected: a photo of an explosive device,critical,Threat level: critical
+CASE_5.jpg,crime_scene_weapon,0.211,0,0,0,0,claude_vision,CLIP detected: a crime scene photo with a weapon,high,Threat level: critical
+CASE_50.jpg,crime_scene_weapon,0.451,0,0,0,0,claude_vision,CLIP detected: a crime scene photo with a weapon,high,Threat level: high
+CASE_6.jpg,crime_scene_weapon,0.35,0,0,0,0,claude_vision,CLIP detected: a crime scene photo with a weapon,high,Threat level: high
+CASE_8.jpg,crime_scene_weapon,0.234,0,0,0,0,claude_vision,CLIP detected: a crime scene photo with a weapon,high,Threat level: high
+CASE_9.jpg,crime_scene_weapon,0.523,0,0,0,0,claude_vision,CLIP detected: a crime scene photo with a weapon,high,Threat level: high
+CASE_9.jpg,weapon_held,0.392,0,0,0,0,claude_vision,CLIP detected: a photo of a criminal holding a weapon,high,Threat level: high

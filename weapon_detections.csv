@@ -1,0 +1,59 @@
+image_name,weapon_label,confidence,description,location,xmin,ymin,xmax,ymax,threat_level,scene_summary
+CASE_1.jpg,crime_scene_weapon,0.304,CLIP detected: a crime scene photo with a weapon,detected_in_image,0,0,0,0,high,Threat level: high
+CASE_10.jpg,no_weapon,0.0,No weapon detected by CLIP,,0,0,0,0,none,
+CASE_11.jpg,crime_scene_weapon,0.435,CLIP detected: a crime scene photo with a weapon,detected_in_image,0,0,0,0,high,Threat level: high
+CASE_12.jpg,no_weapon,0.0,No weapon detected by CLIP,,0,0,0,0,none,
+CASE_13.jpg,crime_scene_weapon,0.633,CLIP detected: a crime scene photo with a weapon,detected_in_image,0,0,0,0,high,Threat level: high
+CASE_14.jpg,crime_scene_weapon,0.202,CLIP detected: a crime scene photo with a weapon,detected_in_image,0,0,0,0,high,Threat level: high
+CASE_15.jpg,crime_scene_weapon,0.614,CLIP detected: a crime scene photo with a weapon,detected_in_image,0,0,0,0,high,Threat level: high
+CASE_16.jpg,crime_scene_weapon,0.62,CLIP detected: a crime scene photo with a weapon,detected_in_image,0,0,0,0,high,Threat level: high
+CASE_17.jpg,crime_scene_weapon,0.387,CLIP detected: a crime scene photo with a weapon,detected_in_image,0,0,0,0,high,Threat level: high
+CASE_18.jpg,no_weapon,0.0,No weapon detected by CLIP,,0,0,0,0,none,
+CASE_19.jpg,no_weapon,0.0,No weapon detected by CLIP,,0,0,0,0,none,
+CASE_2.jpg,crime_scene_weapon,0.469,CLIP detected: a crime scene photo with a weapon,detected_in_image,0,0,0,0,high,Threat level: high
+CASE_20.jpg,crime_scene_weapon,0.356,CLIP detected: a crime scene photo with a weapon,detected_in_image,0,0,0,0,high,Threat level: high
+CASE_21.jpg,pistol,0.266,CLIP detected: a photo of a pistol,detected_in_image,0,0,0,0,high,Threat level: high
+CASE_21.jpg,crime_scene_weapon,0.229,CLIP detected: a crime scene photo with a weapon,detected_in_image,0,0,0,0,high,Threat level: high
+CASE_22.jpg,crime_scene_weapon,0.579,CLIP detected: a crime scene photo with a weapon,detected_in_image,0,0,0,0,high,Threat level: high
+CASE_23.jpg,crime_scene_weapon,0.205,CLIP detected: a crime scene photo with a weapon,detected_in_image,0,0,0,0,high,Threat level: high
+CASE_24.jpg,crime_scene_weapon,0.253,CLIP detected: a crime scene photo with a weapon,detected_in_image,0,0,0,0,high,Threat level: high
+CASE_25.jpg,crime_scene_weapon,0.321,CLIP detected: a crime scene photo with a weapon,detected_in_image,0,0,0,0,high,Threat level: high
+CASE_26.jpg,crime_scene_weapon,0.405,CLIP detected: a crime scene photo with a weapon,detected_in_image,0,0,0,0,high,Threat level: high
+CASE_27.jpg,crime_scene_weapon,0.421,CLIP detected: a crime scene photo with a weapon,detected_in_image,0,0,0,0,high,Threat level: high
+CASE_27.jpg,weapon_held,0.329,CLIP detected: a photo of a criminal holding a weapon,detected_in_image,0,0,0,0,high,Threat level: high
+CASE_28.jpg,crime_scene_weapon,0.477,CLIP detected: a crime scene photo with a weapon,detected_in_image,0,0,0,0,high,Threat level: high
+CASE_29.jpg,crime_scene_weapon,0.782,CLIP detected: a crime scene photo with a weapon,detected_in_image,0,0,0,0,high,Threat level: high
+CASE_3.jpg,no_weapon,0.0,No weapon detected by CLIP,,0,0,0,0,none,
+CASE_30.jpg,crime_scene_weapon,0.401,CLIP detected: a crime scene photo with a weapon,detected_in_image,0,0,0,0,high,Threat level: critical
+CASE_30.jpg,explosive,0.278,CLIP detected: a photo of an explosive device,detected_in_image,0,0,0,0,critical,Threat level: critical
+CASE_31.jpg,crime_scene_weapon,0.687,CLIP detected: a crime scene photo with a weapon,detected_in_image,0,0,0,0,high,Threat level: high
+CASE_32.jpg,crime_scene_weapon,0.395,CLIP detected: a crime scene photo with a weapon,detected_in_image,0,0,0,0,high,Threat level: high
+CASE_33.jpg,crime_scene_weapon,0.856,CLIP detected: a crime scene photo with a weapon,detected_in_image,0,0,0,0,high,Threat level: high
+CASE_34.jpg,no_weapon,0.0,No weapon detected by CLIP,,0,0,0,0,none,
+CASE_35.jpg,crime_scene_weapon,0.467,CLIP detected: a crime scene photo with a weapon,detected_in_image,0,0,0,0,high,Threat level: high
+CASE_35.jpg,weapon_held,0.284,CLIP detected: a photo of a criminal holding a weapon,detected_in_image,0,0,0,0,high,Threat level: high
+CASE_36.jpg,no_weapon,0.0,No weapon detected by CLIP,,0,0,0,0,none,
+CASE_37.jpg,crime_scene_weapon,0.394,CLIP detected: a crime scene photo with a weapon,detected_in_image,0,0,0,0,high,Threat level: high
+CASE_37.jpg,machete,0.287,CLIP detected: a photo of a machete,detected_in_image,0,0,0,0,high,Threat level: high
+CASE_38.jpg,crime_scene_weapon,0.673,CLIP detected: a crime scene photo with a weapon,detected_in_image,0,0,0,0,high,Threat level: high
+CASE_39.jpg,no_weapon,0.0,No weapon detected by CLIP,,0,0,0,0,none,
+CASE_4.jpg,no_weapon,0.0,No weapon detected by CLIP,,0,0,0,0,none,
+CASE_40.jpg,no_weapon,0.0,No weapon detected by CLIP,,0,0,0,0,none,
+CASE_41.jpg,crime_scene_weapon,0.881,CLIP detected: a crime scene photo with a weapon,detected_in_image,0,0,0,0,high,Threat level: high
+CASE_42.jpg,crime_scene_weapon,0.444,CLIP detected: a crime scene photo with a weapon,detected_in_image,0,0,0,0,high,Threat level: critical
+CASE_42.jpg,explosive,0.267,CLIP detected: a photo of an explosive device,detected_in_image,0,0,0,0,critical,Threat level: critical
+CASE_43.png,crime_scene_weapon,0.809,CLIP detected: a crime scene photo with a weapon,detected_in_image,0,0,0,0,high,Threat level: high
+CASE_44.jpg,crime_scene_weapon,0.79,CLIP detected: a crime scene photo with a weapon,detected_in_image,0,0,0,0,high,Threat level: high
+CASE_45.jpg,explosive,0.263,CLIP detected: a photo of an explosive device,detected_in_image,0,0,0,0,critical,Threat level: critical
+CASE_46.jpg,no_weapon,0.0,No weapon detected by CLIP,,0,0,0,0,none,
+CASE_47.jpg,weapon_held,0.583,CLIP detected: a photo of a criminal holding a weapon,detected_in_image,0,0,0,0,high,Threat level: high
+CASE_48.jpg,crime_scene_weapon,0.376,CLIP detected: a crime scene photo with a weapon,detected_in_image,0,0,0,0,high,Threat level: high
+CASE_49.jpg,crime_scene_weapon,0.612,CLIP detected: a crime scene photo with a weapon,detected_in_image,0,0,0,0,high,Threat level: high
+CASE_5.jpg,explosive,0.319,CLIP detected: a photo of an explosive device,detected_in_image,0,0,0,0,critical,Threat level: critical
+CASE_5.jpg,crime_scene_weapon,0.211,CLIP detected: a crime scene photo with a weapon,detected_in_image,0,0,0,0,high,Threat level: critical
+CASE_50.jpg,crime_scene_weapon,0.451,CLIP detected: a crime scene photo with a weapon,detected_in_image,0,0,0,0,high,Threat level: high
+CASE_6.jpg,crime_scene_weapon,0.35,CLIP detected: a crime scene photo with a weapon,detected_in_image,0,0,0,0,high,Threat level: high
+CASE_7.jpg,no_weapon,0.0,No weapon detected by CLIP,,0,0,0,0,none,
+CASE_8.jpg,crime_scene_weapon,0.234,CLIP detected: a crime scene photo with a weapon,detected_in_image,0,0,0,0,high,Threat level: high
+CASE_9.jpg,crime_scene_weapon,0.523,CLIP detected: a crime scene photo with a weapon,detected_in_image,0,0,0,0,high,Threat level: high
+CASE_9.jpg,weapon_held,0.392,CLIP detected: a photo of a criminal holding a weapon,detected_in_image,0,0,0,0,high,Threat level: high

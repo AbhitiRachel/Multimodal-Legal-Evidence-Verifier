@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Legal AI — Multimodal Evidence Audit</title>
+<link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Syne:wght@400;700;800&display=swap" rel="stylesheet"/>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --bg:         #080b10;
+    --surface:    #0e1420;
+    --surface2:   #141c2e;
+    --border:     #1e2d4a;
+    --accent:     #00d4ff;
+    --green:      #00ff88;
+    --red:        #ff3355;
+    --yellow:     #ffd700;
+    --text:       #c8d8f0;
+    --muted:      #7da8e8;
+    --mono:       'Share Tech Mono', monospace;
+    --display:    'Syne', sans-serif;
+  }
+  html, body { background: var(--bg); color: var(--text); font-family: var(--mono); min-height: 100vh; overflow-x: hidden; }
+  body::before {
+    content: ''; position: fixed; inset: 0; pointer-events: none; z-index: 9999;
+    background: repeating-linear-gradient(0deg, transparent, transparent 2px, rgba(0,212,255,0.012) 2px, rgba(0,212,255,0.012) 4px);
+  }
+
+  /* NAV */
+  header {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 16px 40px; border-bottom: 1px solid var(--border);
+    background: rgba(14,20,32,0.95); position: sticky; top: 0; z-index: 100;
+    backdrop-filter: blur(12px);
+  }
+  .header-left { display: flex; align-items: center; gap: 14px; }
+  .logo { width: 34px; height: 34px; border: 2px solid var(--accent); border-radius: 6px; display: flex; align-items: center; justify-content: center; font-size: 16px; }
+  .brand { font-family: var(--display); font-size: 17px; font-weight: 800; color: #fff; }
+  .brand span { color: var(--accent); }
+  .nav-links { display: flex; gap: 6px; }
+  .nav-link {
+    font-size: 12px; letter-spacing: 0.08em; padding: 7px 16px; border-radius: 6px;
+    border: 1px solid var(--border); color: var(--muted); text-decoration: none;
+    transition: all 0.2s; font-family: var(--mono);
+  }
+  .nav-link:hover { border-color: var(--accent); color: var(--accent); }
+  .nav-link.active { background: var(--accent); color: var(--bg); border-color: var(--accent); font-weight: 700; }
+  .status-pill { font-size: 11px; padding: 4px 12px; border-radius: 20px; border: 1px solid var(--green); color: var(--green); letter-spacing: 0.1em; animation: pulse 2s ease-in-out infinite; }
+  @keyframes pulse { 0%,100%{box-shadow:0 0 0 0 rgba(0,255,136,0.2)} 50%{box-shadow:0 0 0 4px rgba(0,255,136,0.05)} }
+
+  /* LAYOUT */
+  .layout { display: grid; grid-template-columns: 240px 1fr; min-height: calc(100vh - 65px); }
+  aside { background: var(--surface); border-right: 1px solid var(--border); padding: 28px 18px; display: flex; flex-direction: column; gap: 22px; }
+  .aside-label { font-size: 10px; letter-spacing: 0.2em; color: var(--muted); text-transform: uppercase; margin-bottom: 8px; }
+  select {
+    width: 100%; background: var(--surface2); border: 1px solid var(--border); color: var(--text);
+    padding: 10px 14px; border-radius: 6px; font-family: var(--mono); font-size: 13px; cursor: pointer;
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%2300d4ff' stroke-width='2'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
+    background-repeat: no-repeat; background-position: right 12px center; transition: border-color 0.2s;
+  }
+  select:focus { outline: none; border-color: var(--accent); }
+  .run-btn {
+    width: 100%; background: var(--accent); color: var(--bg); border: none;
+    padding: 12px; border-radius: 6px; font-family: var(--display); font-weight: 700;
+    font-size: 13px; letter-spacing: 0.08em; cursor: pointer; transition: all 0.2s;
+  }
+  .run-btn:hover { background: #33dfff; transform: translateY(-1px); }
+  .info-box { background: var(--surface2); border: 1px solid var(--border); border-radius: 8px; padding: 14px; font-size: 11px; line-height: 1.8; color: var(--muted); }
+  .info-box strong { color: var(--accent); display: block; margin-bottom: 6px; font-size: 10px; letter-spacing: 0.15em; }
+
+  /* MAIN */
+  main { padding: 32px 36px; display: flex; flex-direction: column; gap: 24px; }
+  .section-header { display: flex; align-items: center; gap: 12px; margin-bottom: 20px; }
+  .section-tag { font-size: 10px; letter-spacing: 0.15em; color: var(--bg); background: var(--accent); padding: 3px 10px; border-radius: 3px; font-family: var(--display); font-weight: 700; }
+  .section-title { font-family: var(--display); font-size: 20px; font-weight: 800; color: #fff; }
+
+  .card-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-bottom: 20px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 20px; position: relative; overflow: hidden; }
+  .card::before { content: ''; position: absolute; top: 0; left: 0; width: 3px; height: 100%; background: var(--accent); border-radius: 3px 0 0 3px; }
+  .card-label { font-size: 10px; letter-spacing: 0.18em; color: var(--muted); text-transform: uppercase; margin-bottom: 10px; }
+  .card-value { font-size: 14px; color: #fff; line-height: 1.6; }
+
+  .image-card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; overflow: hidden; }
+  .image-card img { width: 100%; display: block; object-fit: cover; max-height: 320px; }
+  .image-footer { padding: 10px 16px; font-size: 11px; color: var(--muted); }
+
+  .tags-wrap { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 10px; }
+  .tag { font-size: 11px; padding: 3px 10px; border-radius: 4px; background: var(--surface2); border: 1px solid var(--border); color: var(--muted); }
+  .tag.best { background: rgba(0,212,255,0.1); border-color: var(--accent); color: var(--accent); }
+  .tag.clip { 
+    background: rgba(255,107,53,0.1); 
+    border-color: #ff6b35; 
+    color: #ff6b35; 
+}
+  .bar-wrap { margin-top: 18px; }
+  .bar-label { font-size: 10px; letter-spacing: 0.15em; color: var(--muted); margin-bottom: 6px; }
+  .bar-bg { height: 6px; border-radius: 3px; background: var(--surface2); overflow: hidden; }
+  .bar-fill { height: 100%; border-radius: 3px; transition: width 0.9s cubic-bezier(.23,1,.32,1); }
+  .bar-fill.high   { background: var(--green); }
+  .bar-fill.medium { background: var(--yellow); }
+  .bar-fill.low    { background: var(--red); }
+  .bar-sub { font-size: 11px; color: var(--muted); margin-top: 5px; }
+
+  .verdict-box { border-radius: 10px; padding: 22px 26px; display: flex; align-items: center; gap: 20px; border: 1px solid; margin-top: 20px; }
+  .verdict-box.verified { background: rgba(0,255,136,0.05); border-color: var(--green); }
+  .verdict-box.conflict { background: rgba(255,51,85,0.05);  border-color: var(--red); }
+  .verdict-icon { font-size: 34px; }
+  .verdict-label { font-family: var(--display); font-size: 21px; font-weight: 800; letter-spacing: 0.04em; }
+  .verdict-box.verified .verdict-label { color: var(--green); }
+  .verdict-box.conflict .verdict-label { color: var(--red); }
+  .verdict-sub { font-size: 12px; color: var(--muted); margin-top: 4px; }
+  .score-badge { margin-left: auto; text-align: center; }
+  .score-num { font-family: var(--display); font-size: 30px; font-weight: 800; }
+  .verdict-box.verified .score-num { color: var(--green); }
+  .verdict-box.conflict .score-num { color: var(--red); }
+  .score-lbl { font-size: 9px; color: var(--muted); letter-spacing: 0.18em; }
+
+  .placeholder { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 300px; color: var(--muted); gap: 14px; text-align: center; }
+  .placeholder-icon { font-size: 48px; opacity: 0.3; }
+  .loader { width: 30px; height: 30px; border: 3px solid var(--border); border-top-color: var(--accent); border-radius: 50%; animation: spin 0.8s linear infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-left">
+    <div class="logo">⚖️</div>
+    <div class="brand">Legal<span>AI</span> Verifier</div>
+  </div>
+  <nav class="nav-links">
+    <a href="/" class="nav-link active">🔍 Multimodal Audit</a>
+    <a href="/drift" class="nav-link">🧠 Semantic Drift</a>
+  </nav>
+  <div class="status-pill">● SYSTEM ONLINE</div>
+</header>
+
+<div class="layout">
+  <aside>
+    <div>
+      <div class="aside-label">Case Selection</div>
+      <select id="caseSelect"><option value="">Loading…</option></select>
+    </div>
+    <button class="run-btn" onclick="runAudit()">▶ RUN AUDIT</button>
+    <div class="info-box">
+      <strong>PIPELINE</strong>
+      MODULE 1A — NLP Fact Extraction<br>
+      MODULE 2 — YOLO Vision Detection<br>
+      MODULE 3 — Cosine Similarity Alignment
+    </div>
+    <div class="info-box">
+      <strong>VERDICTS</strong>
+      <span style="color:var(--green)">■</span> VERIFIED — Evidence matches claim<br>
+      <span style="color:var(--red)">■</span> CONFLICT — Contradiction detected
+    </div>
+    <div class="info-box">
+      <strong>NOTE</strong>
+      For witness testimony comparison, use the<br>
+      <a href="/drift" style="color:var(--accent)">🧠 Semantic Drift</a> page.
+    </div>
+  </aside>
+
+  <main id="main">
+    <div class="placeholder">
+      <div class="placeholder-icon">🔍</div>
+      <p>Select a Case ID and click <strong>RUN AUDIT</strong></p>
+    </div>
+  </main>
+</div>
+
+<script>
+async function loadCases() {
+  const res  = await fetch('/api/cases');
+  const data = await res.json();
+  const sel  = document.getElementById('caseSelect');
+  sel.innerHTML = data.cases.map(c => `<option value="${c}">${c}</option>`).join('');
+}
+
+async function runAudit() {
+  const caseId = document.getElementById('caseSelect').value;
+  if (!caseId) return;
+  const main = document.getElementById('main');
+  main.innerHTML = `<div class="placeholder"><div class="loader"></div><p>Running audit for <strong>${caseId}</strong>…</p></div>`;
+  try {
+    const res  = await fetch(`/api/case/${caseId}`);
+    const data = await res.json();
+    if (data.error) { main.innerHTML = `<div class="placeholder"><div class="placeholder-icon">⚠️</div><p>${data.error}</p></div>`; return; }
+    renderAudit(data);
+  } catch(e) {
+    main.innerHTML = `<div class="placeholder"><div class="placeholder-icon">⚠️</div><p>Network error — is the Flask server running?</p></div>`;
+  }
+}
+
+function renderAudit(data) {
+  const mm   = data.multimodal;
+  const main = document.getElementById('main');
+
+  if (mm.error && !mm.image_exists) {
+    main.innerHTML = `<div class="placeholder"><div class="placeholder-icon">📷</div><p>${mm.error}</p></div>`;
+    return;
+  }
+
+  const objects  = mm.all_objects || [];
+  const best     = (mm.best_match || '').toLowerCase();
+  const tagHtml = objects.map(o => {
+    const src = (mm.source_map || {})[o] || 'yolo';
+    const isBest = o.toLowerCase() === best;
+    const cls = isBest ? 'best' : src === 'claude_vision' ? 'clip' : '';
+    const badge = src === 'claude_vision' ? ' 🔬' : '';
+    return `<span class="tag ${cls}" title="${src}">${o}${badge}</span>`;
+}).join('');
+  const s        = mm.similarity_score || 0;
+  const barClass = s > 0.65 ? 'high' : s > 0.4 ? 'medium' : 'low';
+  const barPct   = Math.round(s * 100);
+  const verified = mm.verified;
+
+  const imgHtml = mm.image_exists
+    ? `<div class="image-card"><img src="${mm.image_path}" alt="${data.case_id}" onerror="this.parentElement.innerHTML='<div style=\'padding:40px;text-align:center;color:var(--muted)\'>Image could not load</div>'"/><div class="image-footer">📁 ${data.case_id}.jpg &nbsp;|&nbsp; CCTV / Crime Scene</div></div>`
+    : `<div class="card" style="display:flex;align-items:center;justify-content:center;min-height:160px;"><span style="color:var(--muted);font-size:13px">No image for ${data.case_id}</span></div>`;
+
+  main.innerHTML = `
+    <div class="section-header">
+      <span class="section-tag">MODULE 1A · 2 · 3</span>
+      <span class="section-title">Multimodal Evidence Audit — ${data.case_id}</span>
+    </div>
+    <div class="card-grid">
+      <div class="card">
+        <div class="card-label">📄 NLP Extracted Claim (Module 1A)</div>
+        <div class="card-value">${mm.text_claim || '—'}</div>
+        <div style="font-size:11px;color:var(--muted);margin-top:8px">Source: FIR / Police Statement</div>
+      </div>
+      <div class="card">
+        <div class="card-label">👁 YOLO Best-Match Object (Module 2)</div>
+        <div class="card-value" style="color:var(--accent)">${(mm.best_match||'—').toUpperCase()}</div>
+        <div style="font-size:11px;color:var(--muted);margin-top:8px">Source: CCTV / Crime Scene Image</div>
+        <div class="card-label" style="margin-top:14px">All Detected Objects</div>
+        <div class="tags-wrap">${tagHtml||'<span class="tag">none</span>'}</div>
+      </div>
+    </div>
+    ${imgHtml}
+    <div class="bar-wrap">
+      <div class="bar-label">COSINE SIMILARITY SCORE</div>
+      <div class="bar-bg"><div class="bar-fill ${barClass}" style="width:${barPct}%"></div></div>
+      <div class="bar-sub">${barPct}% match between text claim and best visual object</div>
+    </div>
+    <div class="verdict-box ${verified?'verified':'conflict'}">
+      <div class="verdict-icon">${verified?'✅':'🚨'}</div>
+      <div>
+        <div class="verdict-label">${mm.verdict_label}</div>
+        <div class="verdict-sub">${verified?'Physical evidence is consistent with textual testimony.':'Textual claims are contradicted by the visual evidence.'}</div>
+      </div>
+      <div class="score-badge">
+        <div class="score-num">${s.toFixed(2)}</div>
+        <div class="score-lbl">SIMILARITY</div>
+      </div>
+    </div>`;
+}
+
+loadCases();
+</script>
+</body>
+</html>
